@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">WorldMill</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13222E"/>
+      <stop offset="1" stop-color="#091118"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D9488"/>
+      <stop offset="1" stop-color="#0F4C5C"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#tile)"/>
+  <rect x="0.75" y="0.75" width="126.5" height="126.5" rx="27.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+  <!-- Isometric terrain chunk -->
+  <polygon points="64,22 104,45 64,68 24,45" fill="url(#top)"/>
+  <polygon points="24,45 64,68 64,106 24,83" fill="url(#left)"/>
+  <polygon points="104,45 64,68 64,106 104,83" fill="url(#right)"/>
+  <!-- Surface Nets wireframe contour -->
+  <path d="M44,33.5 L64,45 L84,33.5 M44,56.5 L64,45 L84,56.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="64,22 104,45 64,68 24,45" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Alpine peak crest -->
+  <polygon points="64,30 78,46 64,54 50,46" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>
